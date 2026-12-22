@@ -1,0 +1,10 @@
+.env
+**/.env
+**/node_modules/
+**/vendor/
+**/target/
+**/*.sqlite
+laravel-api/storage/logs/*
+laravel-api/storage/api-docs/*
+!laravel-api/storage/api-docs/.gitkeep
+.DS_Store
